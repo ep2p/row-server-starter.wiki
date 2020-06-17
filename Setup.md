@@ -20,7 +20,7 @@ Add dependency:
 <dependency>
     <groupId>com.github.psychogen-labs</groupId>
     <artifactId>spring-rest-over-ws</artifactId>
-    <version>Tag</version>
+    <version>1.1.0-RELEASE</version>
 </dependency>
 ```
 
