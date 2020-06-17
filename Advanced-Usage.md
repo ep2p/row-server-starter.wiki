@@ -1,4 +1,3 @@
-# Usage - Advanced
 This page covers everything you should know to change take your configuration to next step!
 
 ## Intercept handshake
