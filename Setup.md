@@ -7,11 +7,12 @@ First things first, you can add this project as a module to your own project. Bu
 Add jitpack:
 
 ```
-allprojects {
-    repositories {
-        maven { url 'https://jitpack.io' }
-    }
-}
+<repositories>
+	<repository>
+	    <id>jitpack.io</id>
+	    <url>https://jitpack.io</url>
+	</repository>
+</repositories>
 ```
 
 Add dependency:
