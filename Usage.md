@@ -43,13 +43,4 @@ You should know that you can not get `ServletRequest` or `ServletResponse` in yo
 Also, currently you can not upload files through row.
 
 ## Filters
-You can add your own filters to row filter chain. Currently, the only way to do that is:
-
-1. Create your filter, implementing `RowFilter` interface.
-2. Create a configuration class for your filters.
-3. Autowire all your filters.
-4. Autowire `RowFilterChain` in your configuration.
-5. Add your filters to the filterchain in your configration. you can do it within `@PostConstruct`.
-
-The row filter class that calls your endpoints is `RowInvokerFiler`, so you can add your filters before endpoint invokation or after it. your choice.
-
+You can add your own filters to row filter chain. All you need to do is to implement `RowFilter` interface and then mark it with `@Filter` annotation. Your filter will be scanned and will be added before or after `RowInvokerFiler` which invokes the controller method.
