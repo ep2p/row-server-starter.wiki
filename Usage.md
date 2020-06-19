@@ -40,6 +40,8 @@ One restriction is already mentioned: You should use `@RowQuery` for your query 
 
 You should know that you can not get `ServletRequest` or `ServletResponse` in your controllers or services too. Row can not pass them when invoking controller methods. Instead, someday, it will pass its own request response objects.
 
+Also, currently you can not upload files through row.
+
 ## Filters
 You can add your own filters to row filter chain. Currently, the only way to do that is:
 
