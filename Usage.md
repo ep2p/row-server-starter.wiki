@@ -1,5 +1,3 @@
-# Usage
-
 ## Configuration through properties
 
 By adding the springboot row starter dependency, row will be configured to run when your project starts.
