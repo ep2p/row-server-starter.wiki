@@ -9,6 +9,7 @@ public class RequestDto {
     private String address;
     private JsonNode query;
     private JsonNode body;
+    private Map<String, String> headers;
     private Double version = 1.0;
 }
 ```
@@ -21,6 +22,7 @@ Method is same as rest http methods. Address is the address after ws prefix (con
 public class ResponseDto {
     private String requestId;
     private Object body;
+    private Map<String, String> headers;
     private int status;
 }
 ``` 
