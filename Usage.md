@@ -42,3 +42,7 @@ Also, currently you can not upload files through row.
 
 ## Filters
 You can add your own filters to row filter chain. All you need to do is to implement `RowFilter` interface and then mark it with `@Filter` annotation. Your filter will be scanned and will be added before or after `RowInvokerFiler` which invokes the controller method.
+
+## Publisher Subscriber
+
+See [Publisher Subscriber Page](https://github.com/psychogen-labs/spring-rest-over-ws/wiki/Publisher---Subscriber).
