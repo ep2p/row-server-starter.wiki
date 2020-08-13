@@ -21,7 +21,7 @@ Add dependency:
 <dependency>
     <groupId>com.github.psychogen-labs</groupId>
     <artifactId>spring-rest-over-ws</artifactId>
-    <version>1.2.1-RELEASE</version>
+    <version>1.2.2-RELEASE</version>
 </dependency>
 ```
 
