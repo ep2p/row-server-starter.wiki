@@ -30,7 +30,7 @@ By injecting this class, you can always get session(s) of a user using userId, w
 
 ## Spring Security
 
-While [this demo](https://github.com/psychogen-labs/row-demo) is already the good start, to understand more about how to use spring security in your project too, you can think of this strategy:
+While [this demo](https://github.com/idioglossia/row-demo) is already the good start, to understand more about how to use spring security in your project too, you can think of this strategy:
 
 1. You first override `TokenExtractor` to change the way you want to extract users token from handshake.
 2. Then you change `RowHandshakeAuthHandler` to authorize the user. You can throw `AuthenticationFailedException` if user's token is invalid. Otherwise, make spring security `Authentication` (such as UsernamePasswordAuthentication) and return it as `extra` field in  `WebsocketUserData`. Don't forget to set userId.
