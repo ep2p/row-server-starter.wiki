@@ -1,1 +1,1 @@
-Psychogen Labs - ROW - Spring boot starter
+Idioglossia Lab - ROW - Spring boot starter
