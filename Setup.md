@@ -25,4 +25,4 @@ Add dependency:
 </dependency>
 ```
 
-You can find instructions for gradle and other build tools, with version options in [Jitpack - ROW](https://jitpack.io/#psychogen-labs/spring-rest-over-ws).
+You can find instructions for gradle and other build tools, with version options in [Jitpack - ROW](https://jitpack.io/#idioglossia/spring-rest-over-ws).
