@@ -45,4 +45,4 @@ You can add your own filters to row filter chain. All you need to do is to imple
 
 ## Publisher Subscriber
 
-See [Publisher Subscriber Page](https://github.com/psychogen-labs/spring-rest-over-ws/wiki/Publisher---Subscriber).
+See [Publisher Subscriber Page](https://github.com/idioglossia/spring-rest-over-ws/wiki/Publisher---Subscriber).
