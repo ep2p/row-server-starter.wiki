@@ -1,4 +1,4 @@
-[![](https://jitpack.io/v/psychogen-labs/spring-rest-over-ws.svg)](https://jitpack.io/#psychogen-labs/spring-rest-over-ws)
+[![](https://jitpack.io/v/idioglossia/spring-rest-over-ws.svg)](https://jitpack.io/#idioglossia/spring-rest-over-ws)
 
 First things first, you can add this project as a module to your own project. But you can also use the final releases in your application using your build tools.
 
@@ -19,9 +19,9 @@ Add dependency:
 
 ```
 <dependency>
-    <groupId>com.github.psychogen-labs</groupId>
+    <groupId>com.github.idioglossia</groupId>
     <artifactId>spring-rest-over-ws</artifactId>
-    <version>1.2.3-RELEASE</version>
+    <version>1.3.0-RELEASE</version>
 </dependency>
 ```
 
