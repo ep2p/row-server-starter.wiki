@@ -6,7 +6,7 @@ Row by default intercepts handshake for two reasons:
 1. It checks if websocket sub-protocol is for rest over websocket.
 2. It provides ways to authenticate websocket session and map userId to session.
 
-If by any case you need to override all these interceptors you can check the source code of [WebsocketConfig.java](https://github.com/psychogen-labs/spring-rest-over-ws/blob/master/src/main/java/labs/psychogen/row/config/WebsocketConfig.java). You can see which handler is injected for row. Then you can inject that handler in your own websocket config. Just make sure you set the value of `row.ws.enable` to `false` in your properties.
+If by any case you need to override all these interceptors you can check the source code of [WebsocketConfig.java](https://github.com/idioglossia/spring-rest-over-ws/blob/master/src/main/java/labs/psychogen/row/config/WebsocketConfig.java). You can see which handler is injected for row. Then you can inject that handler in your own websocket config. Just make sure you set the value of `row.ws.enable` to `false` in your properties.
 
 ## Authorization
 
@@ -14,7 +14,7 @@ Row has a default authorization strategy which authorizes all users and assigns 
 
 For starting, create beans that implement `TokenExtractor` and `RowHandshakeAuthHandler` with same qualifiers. This overrides the default authorization method.
 
-You can check [this demo](https://github.com/psychogen-labs/row-demo) to see a simple example of extracting a token with header name of `X-Auth-Token` from handshake and then assign `Authentication` object to user to be used for **Spring Security**.
+You can check [this demo](https://github.com/idioglossia/row-demo) to see a simple example of extracting a token with header name of `X-Auth-Token` from handshake and then assign `Authentication` object to user to be used for **Spring Security**.
 
 ## Context
 
