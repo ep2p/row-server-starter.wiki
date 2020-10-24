@@ -21,7 +21,7 @@ Add dependency:
 <dependency>
     <groupId>com.github.idioglossia</groupId>
     <artifactId>spring-rest-over-ws</artifactId>
-    <version>1.3.4-RELEASE</version>
+    <version>1.3.5-RELEASE</version>
 </dependency>
 ```
 
